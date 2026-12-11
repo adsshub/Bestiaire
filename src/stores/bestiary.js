@@ -21,6 +21,10 @@ export const useBestiaryStore = defineStore('bestiary', () => {
     const creature = creatures.value.find((c) => c.id === id)
     if (creature) creature.isFavorite = !creature.isFavorite
   }
-  
-  return { creatures, toggleFavorite }
+
+  function remove(id) {
+    creatures.value = creatures.value.filter((c) => c.id !== id)
+  }
+
+  return { creatures, toggleFavorite, remove }
 })

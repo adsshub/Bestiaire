@@ -71,6 +71,7 @@ const store = useBestiaryStore();
 
       <button
         type="button"
+        @click="store.remove(creature.id)"
         :aria-label="`Bannir ${creature.name}`"
         class="border-2 border-encre/50 px-2 py-2 font-display text-lg tracking-widest text-encre/60 hover:border-sang hover:text-sang"
       >
