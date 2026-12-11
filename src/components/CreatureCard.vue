@@ -36,7 +36,7 @@ const store = useBestiaryStore();
       <div class="border-2 border-encre p-1">
         <dt class="font-display text-sm tracking-widest">♥ PV</dt>
         <dd class="font-display text-3xl leading-none">
-          {{ creature.pv }}
+          {{ creature.hp }}
         </dd>
       </div>
 
