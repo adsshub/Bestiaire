@@ -15,7 +15,7 @@ const store = useBestiaryStore();
     <header class="flex items-start justify-between gap-2">
       <div>
         <p class="font-display text-sm tracking-widest text-encre/60">
-          N° {{ creature.id }}
+          N° {{ String(creature.id).padStart(2, '0') }}
         </p>
 
         <h3 class="font-display text-3xl leading-none text-sang">
