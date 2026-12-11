@@ -1,4 +1,3 @@
-
 <script setup>
 import CreatureCard from "@/components/CreatureCard.vue";
 import { useBestiaryStore } from "@/stores/bestiary";

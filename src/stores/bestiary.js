@@ -17,5 +17,10 @@ export const useBestiaryStore = defineStore('bestiary', () => {
       legend: 'Il voulait réveiller les morts. Il a réveillé pire.', isFavorite: false },
   ])
 
-  return { creatures }
+  function toggleFavorite(id) {
+    const creature = creatures.value.find((c) => c.id === id)
+    if (creature) creature.isFavorite = !creature.isFavorite
+  }
+  
+  return { creatures, toggleFavorite }
 })

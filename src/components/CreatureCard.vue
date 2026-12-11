@@ -1,7 +1,11 @@
 <script setup>
+import {useBestiaryStore} from "@/stores/bestiary";
+
 defineProps({
   creature: Object
 })
+
+const store = useBestiaryStore();
 </script>
 
 <template>
@@ -54,6 +58,7 @@ defineProps({
     <div class="mt-4 flex gap-2">
       <button
         type="button"
+        @click="store.toggleFavorite(creature.id)"
         :class="creature.isFavorite
           ? 'flex-1 border-2 border-sang bg-sang px-2 py-2 font-display text-lg tracking-widest text-papier'
           : 'flex-1 border-2 border-sang px-2 py-2 font-display text-lg tracking-widest text-sang hover:bg-sang hover:text-papier'"
