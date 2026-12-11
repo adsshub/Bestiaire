@@ -35,6 +35,21 @@ export const useBestiaryStore = defineStore('bestiary', () => {
     creatures.value = creatures.value.filter((c) => c.id !== id)
   }
 
+  function add(creature) {
+  const last = creatures.value[creatures.value.length - 1]
+  const nextId = last ? last.id + 1 : 1
+  creatures.value.push({
+    id: nextId,
+    name: creature.name,
+    type: creature.type,
+    hp: creature.hp,
+    attack: creature.attack,
+    defense: creature.defense,
+    legend: creature.legend,
+    isFavorite: false,
+  })
+  }
+
   return {
   creatures,
   creaturesCount,
@@ -45,5 +60,6 @@ export const useBestiaryStore = defineStore('bestiary', () => {
   averageAttack,
   toggleFavorite,
   remove,
+  add,
 }
 })

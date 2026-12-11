@@ -7,6 +7,6 @@ import InvocationForm from "@/components/InvocationForm.vue";
         <h1 class="poster-title mb-8 font-title text-4xl text-ocre">
           Invoquer une créature
         </h1>
-        <invocationForm />
+        <InvocationForm />
       </section>
 </template>

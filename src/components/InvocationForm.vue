@@ -1,5 +1,10 @@
 <script setup>
 import { ref } from "vue";
+import { useRouter } from "vue-router";
+import { useBestiaryStore } from "@/stores/bestiary";
+
+const router = useRouter();
+const store = useBestiaryStore();
 
 const name = ref("");
 const type = ref("Lac");
@@ -30,6 +35,17 @@ function validate() {
 
 function submit() {
   if (!validate()) return;
+
+  store.add({
+    name: name.value,
+    type: type.value,
+    hp: hp.value,
+    attack: attack.value,
+    defense: defense.value,
+    legend: legend.value,
+  });
+
+  router.push("/");
 }
 </script>
 <template>
