@@ -17,7 +17,7 @@
             Bestiaire
           </RouterLink>
           <RouterLink
-            to="/"
+            to="/invoquer"
             class="border-2 border-papier/70 px-4 py-1 hover:border-ocre hover:text-ocre">
               Invoquer
             </RouterLink>

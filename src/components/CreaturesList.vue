@@ -13,7 +13,7 @@ const store = useBestiaryStore();
       </h1>
 
       <p class="font-display text-xl tracking-widest text-algue">
-        {{ store.creatures.length }} créatures à l'affiche
+        {{ store.creaturesCount }} créatures à l'affiche
       </p>
     </div>
 
