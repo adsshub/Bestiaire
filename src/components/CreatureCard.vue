@@ -1,4 +1,3 @@
-
 <script setup>
 defineProps({
   creature: Object
@@ -7,7 +6,7 @@ defineProps({
 
 <template>
   <article
-    class="paper border-[6px] border-double border-encre p-4 text-encre shadow-[8px_8px_0_0_rgba(0,0,0,0.6)] transition hover:-translate-y-1 hover:rotate-0"
+    class="paper odd:-rotate-1 even:rotate-1 border-[6px] border-double border-encre p-4 text-encre shadow-[8px_8px_0_0_rgba(0,0,0,0.6)] transition hover:-translate-y-1 hover:rotate-0"
   >
     <header class="flex items-start justify-between gap-2">
       <div>
